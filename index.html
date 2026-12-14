@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Light Bulb</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 80px;
+        }
+
+        h2 {
+            color: #ffffff;
+            text-shadow: 0 0 10px cyan;
+        }
+
+        img {
+            display: block;
+            margin: 30px auto;
+            width: 120px;
+        }
+
+        button {
+            padding: 12px 30px;
+            margin: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .on {
+            background-color: #00ff66;
+            color: black;
+            box-shadow: 0 0 15px #00ff66;
+        }
+
+        .off {
+            background-color: #ff1744;
+            color: white;
+            box-shadow: 0 0 15px #ff1744;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            filter: brightness(1.3);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Light Bulb</h2>
+
+    <button class="on"
+        onclick="document.getElementById('myImage').src='https://www.w3schools.com/js/pic_bulbon.gif'">
+        TURN ON
+    </button>
+
+    <button class="off"
+        onclick="document.getElementById('myImage').src='https://www.w3schools.com/js/pic_bulboff.gif'">
+        TURN OFF
+    </button>
+
+    <img id="myImage"
+         src="https://www.w3schools.com/js/pic_bulboff.gif"
+         alt="Light Bulb">
+<text-align>Thank you</text-align>
+</body>
+</html>
